@@ -16,6 +16,8 @@ handle Mr. Mrs. U.S., e.g. being interpreted as end of sentence
 
 highlight text being read?
 
-think of way to handle non-<p> text
+think of way to handle non-&lt;p&gt; text
 
 0x200B not trimmed
+
+separate rate & pitch settings for each voice?
