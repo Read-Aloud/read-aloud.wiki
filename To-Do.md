@@ -1,4 +1,4 @@
-add attribution for Google Translate in extension popup, and when embedding, inside a small popup when the play button is clicked.
+add attribution for Google Translate; in extension popup, and when embedding, inside a small popup when the play button is clicked.
 
 icon disappears in dark themes
 
@@ -12,7 +12,7 @@ show red icon while reading
 
 test against popular viet news site
 
-handle Mr. Mrs. U.S., e.g.
+handle Mr. Mrs. U.S., e.g. being interpreted as end of sentence
 
 highlight text being read?
 
