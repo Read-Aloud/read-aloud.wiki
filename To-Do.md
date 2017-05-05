@@ -1,4 +1,6 @@
-add attribution for Google Translate; in extension popup, and when embedding, inside a small popup when the play button is clicked.
+convert single \n's to space in html text
+
+attribution for Google Translate
 
 icon disappears in dark themes
 
