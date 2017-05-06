@@ -1,3 +1,7 @@
+is default speed too fast?
+
+detect PDF by checking for <embed>
+
 use Amazon Polly
 
 convert single \n's to space in html text
