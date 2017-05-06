@@ -1,6 +1,6 @@
 is default speed too fast?
 
-detect PDF by checking for <embed>
+detect PDF by checking for &lt;embed&gt;
 
 use Amazon Polly
 
