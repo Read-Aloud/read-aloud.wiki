@@ -1,9 +1,3 @@
-is default speed too fast?
-
-detect PDF by checking for &lt;embed&gt;
-
-use Amazon Polly
-
 convert single \n's to space in html text
 
 attribution for Google Translate
