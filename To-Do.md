@@ -1,3 +1,5 @@
+default speed should be slower
+
 select specific GoogleT voice doesn't work
 
 convert single \n's to space in html text
