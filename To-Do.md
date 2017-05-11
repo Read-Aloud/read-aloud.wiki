@@ -1,3 +1,5 @@
+POST entire text to server, which returns audio URLs
+
 default speed should be slower
 
 select specific GoogleT voice doesn't work
