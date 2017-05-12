@@ -1,16 +1,10 @@
 POST entire text to server, which returns audio URLs
 
-default speed should be slower
-
 select specific GoogleT voice doesn't work
 
 convert single \n's to space in html text
 
-attribution for Google Translate
-
 icon disappears in dark themes
-
-double click should fast forward/rewind (next page/previous page)
 
 localization for all popular langs
 
