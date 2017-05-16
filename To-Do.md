@@ -1,4 +1,4 @@
-change to use https://support.lsdsoftware.com
+use new endpoint https://support.lsdsoftware.com
 
 POST entire text to server, which returns audio URLs
 
