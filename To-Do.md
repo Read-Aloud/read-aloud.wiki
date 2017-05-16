@@ -1,3 +1,5 @@
+change to use https://support.lsdsoftware.com
+
 POST entire text to server, which returns audio URLs
 
 select specific GoogleT voice doesn't work
