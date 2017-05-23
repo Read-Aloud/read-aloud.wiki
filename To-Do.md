@@ -1,3 +1,5 @@
+request file:// permission
+
 highlight text being read, show inside textbox in popup
 
 sort voices built-in first; Google built-in voices first
@@ -5,6 +7,8 @@ sort voices built-in first; Google built-in voices first
 use new endpoint https://support.lsdsoftware.com
 
 POST entire text to server, which returns audio URLs
+
+does embedded work on mobile?
 
 select specific GoogleT voice doesn't work
 
