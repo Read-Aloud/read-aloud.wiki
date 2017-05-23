@@ -1,4 +1,6 @@
-sort voices built-in, non-built-in; Google built-in voices first
+highlight text being read, show inside textbox in popup
+
+sort voices built-in first; Google built-in voices first
 
 use new endpoint https://support.lsdsoftware.com
 
@@ -19,8 +21,6 @@ show red icon while reading
 test against popular viet news site
 
 handle Mr. Mrs. U.S., e.g. being interpreted as end of sentence
-
-highlight text being read?
 
 think of way to handle non-&lt;p&gt; text
 
