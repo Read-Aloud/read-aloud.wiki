@@ -1,3 +1,5 @@
+sort voices built-in, non-built-in; Google built-in voices first
+
 use new endpoint https://support.lsdsoftware.com
 
 POST entire text to server, which returns audio URLs
