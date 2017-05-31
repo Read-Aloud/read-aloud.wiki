@@ -1,6 +1,6 @@
 request file:// permission
 
-highlight text being read, show inside textbox in popup
+scribd?
 
 sort voices built-in first; Google built-in voices first
 
