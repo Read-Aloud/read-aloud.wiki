@@ -1,8 +1,12 @@
+sort voices built-in first; Google built-in voices first
+
+options to exclude unwanted voices
+
+user asks to be able to use 32-bit voice on windows?
+
 request file:// permission
 
 scribd?
-
-sort voices built-in first; Google built-in voices first
 
 use new endpoint https://support.lsdsoftware.com
 
