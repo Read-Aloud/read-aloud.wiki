@@ -1,3 +1,5 @@
+make read.amazon.com work better
+
 sort voices built-in first; Google built-in voices first
 
 options to exclude unwanted voices
