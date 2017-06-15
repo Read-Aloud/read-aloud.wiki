@@ -1,12 +1,8 @@
 make read.amazon.com work better
 
-sort voices built-in first; Google built-in voices first
-
 options to exclude unwanted voices
 
 user asks to be able to use 32-bit voice on windows?
-
-request file:// permission
 
 scribd?
 
