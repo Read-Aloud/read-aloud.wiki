@@ -1,10 +1,12 @@
+detect & ignore PDF page header text
+
 make read.amazon.com work better
 
 options to exclude unwanted voices
 
 user asks to be able to use 32-bit voice on windows?
 
-scribd?
+support scribd?
 
 use new endpoint https://support.lsdsoftware.com
 
