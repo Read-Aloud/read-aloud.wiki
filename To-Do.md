@@ -1,3 +1,5 @@
+Google Play books
+
 detect & ignore PDF page header text
 
 make read.amazon.com work better
