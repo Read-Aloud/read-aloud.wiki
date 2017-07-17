@@ -22,7 +22,7 @@ convert single \n's to space in html text
 
 icon disappears in dark themes
 
-localization for all popular langs
+localize for all popular langs (not just app but appstore too)
 
 allow change shortcut key
 
