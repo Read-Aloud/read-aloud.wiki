@@ -10,8 +10,6 @@ user asks to be able to use 32-bit voice on windows?
 
 support scribd?
 
-use new endpoint https://support.lsdsoftware.com
-
 POST entire text to server, which returns audio URLs
 
 does embedded work on mobile?
