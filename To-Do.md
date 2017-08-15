@@ -2,6 +2,8 @@ Google Play books
 
 shortcut keys for Pause/Stop/Next/Prev
 
+port to Firefox
+
 detect & ignore PDF page header text
 
 make read.amazon.com work better
