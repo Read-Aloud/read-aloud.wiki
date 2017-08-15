@@ -1,5 +1,7 @@
 Google Play books
 
+shortcut keys for Pause/Stop/Next/Prev
+
 detect & ignore PDF page header text
 
 make read.amazon.com work better
