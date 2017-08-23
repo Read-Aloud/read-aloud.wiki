@@ -1,3 +1,5 @@
+Bookmarklet for mobile!
+
 Don't use scrollbar for slider, not showing up on some systems
 
 Google Play books
