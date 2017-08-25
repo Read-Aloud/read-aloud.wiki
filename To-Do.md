@@ -1,3 +1,5 @@
+Mention PDF support in webstore description
+
 Blogspot
 
 Bookmarklet for mobile!
