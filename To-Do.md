@@ -1,3 +1,5 @@
+Yuzu support?
+
 Mention PDF support in webstore description
 
 Blogspot
