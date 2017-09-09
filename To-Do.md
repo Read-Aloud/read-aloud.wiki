@@ -1,16 +1,12 @@
-report issue in background page
+report issue submit from background page
 
-Yuzu support?
+Google Play books, Blogspot, Yuzu, Elsevier, Scribd support?
 
 Mention PDF support in webstore description
-
-Blogspot
 
 Bookmarklet for mobile!
 
 Don't use scrollbar for slider, not showing up on some systems
-
-Google Play books
 
 shortcut keys for Pause/Stop/Next/Prev
 
@@ -23,8 +19,6 @@ make read.amazon.com work better
 options to exclude unwanted voices
 
 user asks to be able to use 32-bit voice on windows?
-
-support scribd?
 
 POST entire text to server, which returns audio URLs
 
