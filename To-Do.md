@@ -1,3 +1,5 @@
+report issue in background page
+
 Yuzu support?
 
 Mention PDF support in webstore description
