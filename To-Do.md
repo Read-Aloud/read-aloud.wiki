@@ -1,3 +1,5 @@
+remove control chars in SSML
+
 report issue submit from background page
 
 Google Play books, Blogspot, Yuzu, Elsevier, Scribd support?
