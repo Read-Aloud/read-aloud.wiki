@@ -1,3 +1,5 @@
+pdf.js use transform data to piece texts together
+
 remove control chars in SSML
 
 report issue submit from background page
