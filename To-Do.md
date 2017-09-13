@@ -1,10 +1,10 @@
+remove absolutely positioned elements inside paragraphs
+
 display error local PDFs can't be read, tell user to use dropmeafile
 
 pdf.js use transform data to piece texts together
 
 remove control chars in SSML
-
-report issue submit from background page
 
 Google Play books, Blogspot, Yuzu, Elsevier, Scribd support?
 
