@@ -1,4 +1,8 @@
+provide an enhancement requests page with upvotes
+
 remove absolutely positioned elements inside paragraphs
+
+MathML support?
 
 display error local PDFs can't be read, tell user to use dropmeafile
 
