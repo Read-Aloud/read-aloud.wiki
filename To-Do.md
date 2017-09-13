@@ -1,3 +1,5 @@
+display error local PDFs can't be read, tell user to use dropmeafile
+
 pdf.js use transform data to piece texts together
 
 remove control chars in SSML
