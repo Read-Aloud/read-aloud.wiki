@@ -10,7 +10,7 @@ pdf.js use transform data to piece texts together
 
 remove control chars in SSML
 
-Google Play books, Blogspot, Yuzu, Elsevier, Scribd support?
+Khan Academy, Google Play books, Blogspot, Yuzu, Elsevier, Scribd support?
 
 Mention PDF support in webstore description
 
