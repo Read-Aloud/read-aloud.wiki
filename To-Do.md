@@ -1,3 +1,5 @@
+handle comma-separated Content-Language
+
 provide an enhancement requests page with upvotes
 
 remove absolutely positioned elements inside paragraphs
