@@ -1,3 +1,5 @@
+getText() to use innerText instead of $.text()
+
 handle comma-separated Content-Language
 
 provide an enhancement requests page with upvotes
