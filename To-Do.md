@@ -1,3 +1,5 @@
+Include user settings in issue report
+
 Google Docs can't read selected text
 
 getText() to use innerText instead of $.text()
