@@ -14,7 +14,7 @@ pdf.js use transform data to piece texts together
 
 remove control chars in SSML
 
-Quora, Khan Academy, Google Play books, Blogspot, Yuzu, Elsevier, Scribd support?
+Quora, Khan Academy, Google Play books, Blogspot, Yuzu, Elsevier, Scribd, Bookshelf support?
 
 Mention PDF support in webstore description
 
