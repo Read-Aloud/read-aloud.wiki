@@ -1,3 +1,5 @@
+Google Docs can't read selected text
+
 getText() to use innerText instead of $.text()
 
 handle comma-separated Content-Language
