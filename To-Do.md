@@ -28,6 +28,8 @@ options to exclude unwanted voices
 
 POST entire text to server, which returns audio URLs
 
+additional Viet voices from OpenFPT
+
 does embedded work on mobile?
 
 select specific GoogleT voice doesn't work
