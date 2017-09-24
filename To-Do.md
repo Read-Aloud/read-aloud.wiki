@@ -1,32 +1,20 @@
 Rate limiting by IP
 
-Include user settings in issue report
-
 Google Docs can't read selected text
-
-getText() to use innerText instead of $.text()
-
-handle comma-separated Content-Language
 
 provide an enhancement requests page with upvotes
 
-remove absolutely positioned elements inside paragraphs
-
 MathML support?
 
-display error local PDFs can't be read, tell user to use dropmeafile
-
-pdf.js use transform data to piece texts together
+allow user to upload local PDFs for reading
 
 remove control chars in SSML
 
 Quora, Khan Academy, Google Play books, Blogspot, Yuzu, Elsevier, Scribd, Bookshelf support?
 
-Mention PDF support in webstore description
-
 Bookmarklet for mobile!
 
-Don't use scrollbar for slider, not showing up on some systems
+Don't use scrollbar for slider, not showing up on some systems (chromebook)
 
 shortcut keys for Pause/Stop/Next/Prev
 
@@ -37,8 +25,6 @@ detect & ignore PDF page header text
 make read.amazon.com work better
 
 options to exclude unwanted voices
-
-user asks to be able to use 32-bit voice on windows?
 
 POST entire text to server, which returns audio URLs
 
