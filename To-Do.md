@@ -6,15 +6,11 @@ provide an enhancement requests page with upvotes
 
 MathML support?
 
-allow user to upload local PDFs for reading
-
 remove control chars in SSML
 
 Quora, Khan Academy, Google Play books, Blogspot, Yuzu, Elsevier, Scribd, Bookshelf support?
 
 Bookmarklet for mobile!
-
-Don't use scrollbar for slider, not showing up on some systems (chromebook)
 
 shortcut keys for Pause/Stop/Next/Prev
 
