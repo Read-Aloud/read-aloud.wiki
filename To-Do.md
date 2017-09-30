@@ -1,3 +1,5 @@
+Hide "max length of sentence" option, only confuses user, reset value if > 36
+
 Rate limiting by IP
 
 Google Docs can't read selected text
