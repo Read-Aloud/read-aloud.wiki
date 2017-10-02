@@ -1,4 +1,6 @@
-Show error when empty text, Google Play book
+Maybe lower the 7x cut off
+
+Show error when empty text
 
 Hide "max length of sentence" option, only confuses user, reset value if > 36
 
