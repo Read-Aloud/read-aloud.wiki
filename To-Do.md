@@ -1,3 +1,5 @@
+Show error when empty text, Google Play book
+
 Hide "max length of sentence" option, only confuses user, reset value if > 36
 
 Rate limiting by IP
