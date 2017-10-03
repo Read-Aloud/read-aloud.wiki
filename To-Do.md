@@ -12,7 +12,7 @@ provide an enhancement requests page with upvotes
 
 MathML support?
 
-Khan Academy, Google Play books, Blogspot, Yuzu, Elsevier, Scribd, Bookshelf support?
+Google Play books, Blogspot, Yuzu, Elsevier, Scribd, Bookshelf support?
 
 Bookmarklet for mobile!
 
