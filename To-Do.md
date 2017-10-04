@@ -1,3 +1,5 @@
+Consider parent of text nodes that have at least 1 sibling text nodes as candidate text blocks
+
 Maybe lower the 7x cut off
 
 Show error when empty text
