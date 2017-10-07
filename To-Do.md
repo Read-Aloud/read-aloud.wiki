@@ -1,7 +1,3 @@
-Consider parent of text nodes that have at least 1 sibling text nodes as candidate text blocks
-
-Maybe lower the 7x cut off
-
 Show error when empty text
 
 Hide "max length of sentence" option, only confuses user, reset value if > 36
@@ -14,7 +10,7 @@ provide an enhancement requests page with upvotes
 
 MathML support?
 
-Google Play books, Blogspot, Yuzu, Elsevier, Scribd, Bookshelf support?
+Google Play books, Blogspot, Yuzu, Elsevier, Scribd, Bookshelf, ReadAnyBook support?
 
 Bookmarklet for mobile!
 
