@@ -1,6 +1,14 @@
-Show error when empty text
+extend TTL of uploaded pdf to debug reported issues
 
-Hide "max length of sentence" option, only confuses user, reset value if > 36
+read any textblock with at least Min(Max/10, X) characters
+
+also skip children of <a>
+
+paging buttons for PDF
+
+setup backup jobs for databases
+
+server-side detectLanguage fallback
 
 Rate limiting by IP
 
