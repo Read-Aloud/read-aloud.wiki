@@ -18,7 +18,7 @@ shortcut keys for Pause/Stop/Next/Prev
 
 port to Firefox
 
-detect & ignore PDF page header text
+read PDF text in order of y coordinates
 
 make read.amazon.com work better
 
