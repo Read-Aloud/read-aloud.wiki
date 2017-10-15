@@ -1,3 +1,5 @@
+on uninstall mark installation as inactive, IP correlation
+
 social sharing
 
 extend TTL of uploaded pdf to debug reported issues
