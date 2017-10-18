@@ -2,8 +2,6 @@ social sharing
 
 extend TTL of uploaded pdf to debug reported issues
 
-read any textblock with at least Min(Max/10, X) characters
-
 setup backup jobs for databases
 
 Rate limiting by IP
