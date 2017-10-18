@@ -1,3 +1,5 @@
+checkbox show premium voices
+
 social sharing
 
 extend TTL of uploaded pdf to debug reported issues
