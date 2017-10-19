@@ -1,4 +1,4 @@
-checkbox show premium voices
+move Amazon voices to separate extension
 
 social sharing
 
