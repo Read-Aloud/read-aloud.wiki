@@ -1,3 +1,5 @@
+should use min(100, max/10) as threshold
+
 move Amazon voices to separate extension
 
 social sharing
