@@ -1,4 +1,6 @@
-skip <a> only if has href
+use a lower threshold for East Asian languages
+
+skip A only if has href
 
 move Amazon voices to separate extension
 
