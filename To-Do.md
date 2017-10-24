@@ -1,4 +1,4 @@
-should use min(100, max/10) as threshold
+skip <a> only if has href
 
 move Amazon voices to separate extension
 
