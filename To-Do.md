@@ -1,4 +1,5 @@
 use a lower threshold for East Asian languages
+what if a 0 threshold and figure out other ways to skip over text you don't want to read?
 
 skip A only if has href
 
