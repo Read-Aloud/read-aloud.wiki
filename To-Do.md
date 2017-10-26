@@ -1,3 +1,5 @@
+a button next to speed slider, when clicked change to textbox
+
 catch playback error in RemoteTTS and stop speech
 
 use a lower threshold for East Asian languages
