@@ -1,23 +1,14 @@
 a button next to speed slider, when clicked change to textbox
 
-catch playback error in RemoteTTS and stop speech
-
 use a lower threshold for East Asian languages
 what if a 0 threshold and figure out other ways to skip over text you don't want to read?
-
 skip A only if has href
 
-move Amazon voices to separate extension
-
 social sharing
-
-extend TTL of uploaded pdf to debug reported issues
 
 setup backup jobs for databases
 
 Rate limiting by IP
-
-provide an enhancement requests page with upvotes
 
 Bookmarklet for mobile!
 
