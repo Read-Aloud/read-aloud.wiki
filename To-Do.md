@@ -1,8 +1,6 @@
-a button next to speed slider, when clicked change to textbox
+when rate is max, link appears "not fast enough?", clicking will set slider range to 4
 
-use a lower threshold for East Asian languages
-what if a 0 threshold and figure out other ways to skip over text you don't want to read?
-skip A only if has href
+use a lower threshold for East Asian languages?
 
 social sharing
 
