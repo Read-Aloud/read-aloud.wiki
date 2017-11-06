@@ -1,4 +1,4 @@
-when rate is max, link appears "not fast enough?", clicking will set slider range to 4
+modify logic to handle even bad list markup (non-LI)?
 
 use a lower threshold for East Asian languages?
 
