@@ -1,3 +1,5 @@
+understand and utilize ARIA markup
+
 cohesive treatment of stand-alone tables?
 
 use a lower threshold for East Asian languages?
