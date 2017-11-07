@@ -1,4 +1,4 @@
-modify logic to handle even bad list markup (non-LI)?
+cohesive treatment of stand-alone tables?
 
 use a lower threshold for East Asian languages?
 
