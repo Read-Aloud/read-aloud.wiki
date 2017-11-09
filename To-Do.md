@@ -1,7 +1,5 @@
 understand and utilize ARIA markup
 
-cohesive treatment of stand-alone tables?
-
 use a lower threshold for East Asian languages?
 
 social sharing
@@ -11,8 +9,6 @@ setup backup jobs for databases
 Rate limiting by IP
 
 Bookmarklet for mobile!
-
-shortcut keys for Pause/Stop/Next/Prev
 
 make read.amazon.com work better
 
@@ -25,8 +21,6 @@ does embedded work on mobile?
 select specific GoogleT voice doesn't work
 
 convert single \n's to space in html text
-
-allow change shortcut key
 
 show red icon while reading
 
