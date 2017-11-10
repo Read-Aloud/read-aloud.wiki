@@ -4,8 +4,6 @@ use a lower threshold for East Asian languages?
 
 social sharing
 
-setup backup jobs for databases
-
 Rate limiting by IP
 
 Bookmarklet for mobile!
