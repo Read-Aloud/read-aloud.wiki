@@ -2,10 +2,6 @@ understand and utilize ARIA markup
 
 use a lower threshold for East Asian languages?
 
-social sharing
-
-Rate limiting by IP
-
 Bookmarklet for mobile!
 
 make read.amazon.com work better
