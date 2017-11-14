@@ -1,3 +1,5 @@
+capture page markup in issue report
+
 understand and utilize ARIA markup
 
 use a lower threshold for East Asian languages?
