@@ -1,3 +1,5 @@
+consider slowing down Google voices
+
 capture page markup in issue report
 
 understand and utilize ARIA markup
