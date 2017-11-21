@@ -16,8 +16,6 @@ POST entire text to server, which returns audio URLs
 
 does embedded work on mobile?
 
-select specific GoogleT voice doesn't work
-
 convert single \n's to space in html text
 
 show red icon while reading
