@@ -1,3 +1,5 @@
+add missing Amazon voices
+
 consider slowing down Google voices
 
 capture page markup in issue report
