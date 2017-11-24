@@ -1,3 +1,5 @@
+display message if PDF contains no text
+
 report issue "leave your email if you wish to follow up"
 
 display a warning when rate is set too high
