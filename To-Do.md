@@ -1,3 +1,5 @@
+display a warning when rate is set too high
+
 add missing Amazon voices
 
 consider slowing down Google voices
