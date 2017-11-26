@@ -1,3 +1,5 @@
+track tts service response time stats
+
 consider slowing down Google voices
 
 capture page markup in issue report
