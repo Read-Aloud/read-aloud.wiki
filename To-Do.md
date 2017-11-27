@@ -1,3 +1,5 @@
+not resuming where paused
+
 track tts service response time stats
 
 consider slowing down Google voices
