@@ -1,3 +1,5 @@
+when concatenating PDF text fragments, always insert whitespace in between
+
 not resuming where paused
 
 track tts service response time stats
