@@ -1,4 +1,4 @@
-when concatenating PDF text fragments, always insert whitespace in between
+multi-page docs may misdetect language if first page has few text
 
 not resuming where paused
 
