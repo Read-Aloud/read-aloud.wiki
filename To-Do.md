@@ -1,9 +1,5 @@
 multi-page docs may misdetect language if first page has few text
 
-not resuming where paused
-
-track tts service response time stats
-
 consider slowing down Google voices
 
 capture page markup in issue report
