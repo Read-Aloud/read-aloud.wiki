@@ -1,3 +1,5 @@
+implement state machine in googletr_tts.js, issue clicking stop in between chunks
+
 multi-page docs may misdetect language if first page has few text
 
 consider slowing down Google voices
