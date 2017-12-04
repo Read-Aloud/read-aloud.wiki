@@ -1,3 +1,7 @@
+sometimes fail to load PDF viewer (first time)
+
+not showing spinner while waiting for page to finish loading
+
 consider slowing down Google voices
 
 capture page markup in issue report
