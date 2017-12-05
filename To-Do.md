@@ -1,3 +1,5 @@
+implement caching
+
 sometimes continue speaking even though clicked pause/stop
 
 sometimes fail to load PDF viewer (first time)
