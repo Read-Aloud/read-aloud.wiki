@@ -1,6 +1,6 @@
-implement caching
+add ToS & Pp on github.io page
 
-sometimes continue speaking even though clicked pause/stop
+implement caching
 
 sometimes fail to load PDF viewer (first time)
 
