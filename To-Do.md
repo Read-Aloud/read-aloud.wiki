@@ -1,3 +1,5 @@
+race condition if stop/pause occur before oncanplay event
+
 add ToS & Pp on github.io page
 
 implement caching
