@@ -1,3 +1,5 @@
+should always insert spaces between PDF text spans
+
 race condition if stop/pause occur before oncanplay event
 
 add ToS & Pp on github.io page
