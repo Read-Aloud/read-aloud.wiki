@@ -1,3 +1,5 @@
+rewind not working for native Microsoft voices
+
 should always insert spaces between PDF text spans
 
 race condition if stop/pause occur before oncanplay event
