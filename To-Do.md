@@ -1,3 +1,5 @@
+pick wrong voice on translated page, maybe let's always detect language
+
 rewind not working for native Microsoft voices
 
 should always insert spaces between PDF text spans
