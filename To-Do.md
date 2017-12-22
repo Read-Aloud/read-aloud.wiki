@@ -1,3 +1,5 @@
+problem pausing with Google Female TTS voice extension
+
 pick wrong voice on translated page, maybe let's always detect language
 
 rewind not working for native Microsoft voices
