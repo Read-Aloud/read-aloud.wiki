@@ -1,3 +1,5 @@
+Russian needs smaller chunk size
+
 problem pausing with Google Female TTS voice extension
 
 pick wrong voice on translated page, maybe let's always detect language
