@@ -1,3 +1,5 @@
+Ability to resize highlight window
+
 Russian needs smaller chunk size
 
 problem pausing with Google Female TTS voice extension
