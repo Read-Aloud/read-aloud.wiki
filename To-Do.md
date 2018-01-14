@@ -1,3 +1,5 @@
+A button in the popup to allow user select where to start reading
+
 Ability to resize highlight window
 
 Russian needs smaller chunk size
