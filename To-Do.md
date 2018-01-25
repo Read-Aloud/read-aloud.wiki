@@ -1,4 +1,4 @@
-Have a delay when user uses FF/RW buttons to avoid unnecessary speech generation
+Play audio from content script
 
 A button in the popup to allow user select where to start reading
 
