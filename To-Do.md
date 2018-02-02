@@ -1,3 +1,5 @@
+Inject script into all frames
+
 Play audio from content script
 
 A button in the popup to allow user select where to start reading
