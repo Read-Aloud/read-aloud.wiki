@@ -1,6 +1,6 @@
 Show error message on known unsupported sites
 
-Inject script into all frames
+Show how much time is left
 
 Play audio from content script
 
@@ -12,8 +12,6 @@ Russian needs smaller chunk size
 
 problem pausing with Google Female TTS voice extension
 
-pick wrong voice on translated page, maybe let's always detect language
-
 rewind not working for native Microsoft voices
 
 should always insert spaces between PDF text spans
@@ -21,8 +19,6 @@ should always insert spaces between PDF text spans
 race condition if stop/pause occur before oncanplay event
 
 add ToS & Pp on github.io page
-
-implement caching
 
 sometimes fail to load PDF viewer (first time)
 
