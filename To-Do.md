@@ -1,3 +1,5 @@
+Show error message on known unsupported sites
+
 Inject script into all frames
 
 Play audio from content script
