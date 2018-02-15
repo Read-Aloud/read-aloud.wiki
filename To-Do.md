@@ -1,3 +1,5 @@
+Detect lang once for entire doc rather than on every page
+
 Show error message on known unsupported sites
 
 Show how much time is left
