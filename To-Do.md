@@ -32,7 +32,7 @@ use a lower threshold for East Asian languages?
 
 Bookmarklet for mobile!
 
-make read.amazon.com work better
+make read.amazon.com work better (also not reading lists)
 
 does embedded work on mobile?
 
