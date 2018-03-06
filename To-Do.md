@@ -32,7 +32,9 @@ use a lower threshold for East Asian languages?
 
 Bookmarklet for mobile!
 
-make read.amazon.com work better (also not reading lists)
+make read.amazon.com work better
+- not reading lists (The China Study chapter 3)
+- skipping first paragraph (page 52)
 
 does embedded work on mobile?
 
