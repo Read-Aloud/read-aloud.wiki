@@ -8,10 +8,6 @@ Play audio from content script
 
 A button in the popup to allow user select where to start reading
 
-Ability to resize highlight window
-
-Russian needs smaller chunk size
-
 problem pausing with Google Female TTS voice extension
 
 rewind not working for native Microsoft voices
@@ -22,15 +18,13 @@ race condition if stop/pause occur before oncanplay event
 
 add ToS & Pp on github.io page
 
-sometimes fail to load PDF viewer (first time)
-
 consider slowing down Google voices
 
 capture page markup in issue report
 
 understand and utilize ARIA markup
 
-use a lower threshold for East Asian languages?
+use a lower para threshold for East Asian languages
 
 Bookmarklet for mobile!
 
@@ -41,7 +35,5 @@ make read.amazon.com work better
 does embedded work on mobile?
 
 show red icon while reading
-
-test against popular viet news site
 
 handle Mr. Mrs. U.S., e.g. being interpreted as end of sentence
