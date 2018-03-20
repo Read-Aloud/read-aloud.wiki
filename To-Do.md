@@ -1,5 +1,3 @@
-Use a textarea for highlight so user can resize?
-
 Show error message on known unsupported sites
 
 Show how much time is left
