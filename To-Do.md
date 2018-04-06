@@ -1,3 +1,5 @@
+Auto-select voice selection should be made on server-side, Amazon-Microsoft-Google
+
 Show error message on known unsupported sites
 
 Show how much time is left
