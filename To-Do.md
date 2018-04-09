@@ -1,3 +1,5 @@
+add cross-origin permission to translate.google.com and call directly from client
+
 Auto-select voice selection should be made on server-side, Amazon-Microsoft-Google
 
 Show error message on known unsupported sites
