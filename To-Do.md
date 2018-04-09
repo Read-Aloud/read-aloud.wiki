@@ -1,4 +1,4 @@
-add cross-origin permission to translate.google.com and call directly from client
+open tab translate.google.com, call Wq() to get token, play audio directly in page
 
 Auto-select voice selection should be made on server-side, Amazon-Microsoft-Google
 
