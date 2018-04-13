@@ -1,3 +1,5 @@
+language detection - alias 'iw' to 'he'
+
 open tab translate.google.com, call Wq() to get token, play audio directly in page
 
 Auto-select voice selection should be made on server-side, Amazon-Microsoft-Google
