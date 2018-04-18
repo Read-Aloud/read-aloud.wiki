@@ -1,3 +1,5 @@
+Indonesian needs lower word limit https://bersihhatiku.wordpress.com/2016/09/29/tafsir-tadabbur-tentang-kaburo-maqtan/
+
 language detection - alias 'iw' to 'he'
 
 open tab translate.google.com, call Wq() to get token, play audio directly in page
