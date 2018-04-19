@@ -1,3 +1,5 @@
+explain common issues in report issues page
+
 auto-scroll addon functionality
 
 Indonesian needs lower word limit https://bersihhatiku.wordpress.com/2016/09/29/tafsir-tadabbur-tentang-kaburo-maqtan/
