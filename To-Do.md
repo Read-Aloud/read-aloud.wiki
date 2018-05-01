@@ -1,3 +1,5 @@
+display informative error message when cannot access webstore page, user tends to click right after install
+
 explain common issues in report issues page
 
 auto-scroll addon functionality
