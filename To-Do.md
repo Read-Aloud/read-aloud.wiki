@@ -1,3 +1,5 @@
+need to test local voices on MacOS
+
 Spanish needs slightly lower word limit http://promociondeeventos.sld.cu/redpromotores/diez-reglas-simples-para-organizar-un-encuentro-cientifico/
 
 display informative error message when no text found
