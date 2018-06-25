@@ -1,3 +1,5 @@
+"---" breaks Amazon voice http://gravitytales.com/novel/reincarnation-of-the-strongest-sword-god/rssg-chapter-331
+
 test local Microsoft voice on FF
 
 can we handle Drive PDF when previewing from within Google Drive
