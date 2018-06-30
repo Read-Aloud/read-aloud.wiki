@@ -2,8 +2,6 @@
 
 test local Microsoft voice on FF
 
-can we handle Drive PDF when previewing from within Google Drive
-
 can we handle Google Docs in Edit mode?
 
 need to test local voices on MacOS
@@ -47,5 +45,3 @@ make read.amazon.com work better
 does embedded work on mobile?
 
 show red icon while reading
-
-handle Mr. Mrs. U.S., e.g. being interpreted as end of sentence
