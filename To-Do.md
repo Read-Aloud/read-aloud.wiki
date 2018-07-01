@@ -2,8 +2,6 @@
 
 test local Microsoft voice on FF
 
-can we handle Google Docs in Edit mode?
-
 need to test local voices on MacOS
 
 explain common issues in report issues page
@@ -35,8 +33,6 @@ capture page markup in issue report
 understand and utilize ARIA markup
 
 use a lower para threshold for East Asian languages
-
-Bookmarklet for mobile!
 
 make read.amazon.com work better
 - not reading lists (The China Study chapter 3)
