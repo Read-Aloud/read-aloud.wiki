@@ -1,6 +1,7 @@
 Out of Memory on Android https://www.cbc.ca/news/politics/trudeau-tariffs-canada-day-1.4730323
 
 "---" breaks Amazon voice http://gravitytales.com/novel/reincarnation-of-the-strongest-sword-god/rssg-chapter-331
+test how voices handle "---" and "___" and preprocess if necessary
 
 test local Microsoft voice on FF
 
