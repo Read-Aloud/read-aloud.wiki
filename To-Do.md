@@ -1,3 +1,5 @@
+reported: FF Android ff/rw not working
+
 "Chrome OS UK English" voice can't pause
 
 Out of Memory on Android https://www.cbc.ca/news/politics/trudeau-tariffs-canada-day-1.4730323
