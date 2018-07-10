@@ -1,3 +1,5 @@
+FF update broke PDF function
+
 reported: FF Android ff/rw not working
 
 "Chrome OS UK English" voice can't pause
