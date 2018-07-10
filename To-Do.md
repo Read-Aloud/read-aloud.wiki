@@ -1,5 +1,3 @@
-FF update broke PDF function
-
 reported: FF Android ff/rw not working
 
 "Chrome OS UK English" voice can't pause
@@ -15,8 +13,6 @@ need to test local voices on MacOS
 
 explain common issues in report issues page
 
-auto-scroll addon functionality
-
 open tab translate.google.com, call Wq() to get token, play audio directly in page
 
 Auto-select voice selection should be made on server-side, Amazon-Microsoft-Google
@@ -24,8 +20,6 @@ Auto-select voice selection should be made on server-side, Amazon-Microsoft-Goog
 Show how much time is left
 
 Play audio from content script
-
-A button in the popup to allow user select where to start reading
 
 problem pausing with Google Female TTS voice extension
 
