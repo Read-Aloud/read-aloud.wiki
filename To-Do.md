@@ -1,3 +1,5 @@
+https://support.lsdsoftware.com/read-aloud/speak/en/Amazon%20Australian%20English%20(Russell)?q=%E2%80%A6%0A%0A
+
 reported: FF Android ff/rw not working
 
 "Chrome OS UK English" voice can't pause
