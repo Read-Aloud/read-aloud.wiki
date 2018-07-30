@@ -10,7 +10,7 @@ Out of Memory on Android https://www.cbc.ca/news/politics/trudeau-tariffs-canada
 
 "---" breaks Amazon voice http://gravitytales.com/novel/reincarnation-of-the-strongest-sword-god/rssg-chapter-331
 test how voices handle "---" and "___" and preprocess if necessary.
-user reports Microsoft voice freeze on "~~~" and "***" http://www.agaysex.com/When-im-with-you-Part-3/
+user reports Microsoft voice freeze on "~~~" and "***" http://www.agaysex.com/When-im-with-you-Part-3/ https://www.globalresearch.ca/this-is-apartheid-there-is-no-better-word-for-it-calls-for-boycott-growing-among-mainstream-israelis/5646401
 
 test local Microsoft voice on FF
 
