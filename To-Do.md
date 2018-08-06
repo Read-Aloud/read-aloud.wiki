@@ -1,3 +1,5 @@
+User suggest ability to click on a paragraph in the highlighting window and have it start reading at that location
+
 Remove unavailable voices
 
 RemoteTtsEngine should break up utterance if too large, i.e. when invoked from external
