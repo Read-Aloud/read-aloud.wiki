@@ -1,7 +1,3 @@
-User suggest ability to click on a paragraph in the highlighting window and have it start reading at that location
-
-Remove unavailable voices
-
 RemoteTtsEngine should break up utterance if too large, i.e. when invoked from external
 
 https://support.lsdsoftware.com/read-aloud/speak/en/Amazon%20Australian%20English%20(Russell)?q=%E2%80%A6%0A%0A
@@ -22,14 +18,6 @@ test local Microsoft voice on FF
 need to test local voices on MacOS
 
 explain common issues in report issues page
-
-open tab translate.google.com, call Wq() to get token, play audio directly in page
-
-Auto-select voice selection should be made on server-side, Amazon-Microsoft-Google
-
-Show how much time is left
-
-Play audio from content script
 
 problem pausing with Google Female TTS voice extension
 
