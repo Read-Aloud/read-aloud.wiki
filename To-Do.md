@@ -1,3 +1,5 @@
+local MS voice handling of `<text are here>`
+
 RemoteTtsEngine should break up utterance if too large, i.e. when invoked from external
 
 https://support.lsdsoftware.com/read-aloud/speak/en/Amazon%20Australian%20English%20(Russell)?q=%E2%80%A6%0A%0A
