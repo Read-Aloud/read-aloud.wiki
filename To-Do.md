@@ -1,3 +1,5 @@
+when select Matthew/Joanna/etc. ask user to enter aWS creds
+
 local MS voice handling of `<text are here>`
 
 RemoteTtsEngine should break up utterance if too large, i.e. when invoked from external
