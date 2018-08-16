@@ -1,3 +1,5 @@
+after pdf-viewer loaded, [embed] PDF test returns false
+
 When voice's language and detected language mismatch, should warn user?
 
 "Timeout waiting for content script to connect" caused mostly because page not finished loading
