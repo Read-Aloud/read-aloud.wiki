@@ -1,3 +1,5 @@
+when text too short, don't use language detection, assume EN
+
 when select Matthew/Joanna/etc. ask user to enter aWS creds
 
 local MS voice handling of `<text are here>`
