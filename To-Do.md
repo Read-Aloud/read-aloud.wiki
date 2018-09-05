@@ -1,3 +1,5 @@
+For cross-domain iframes, try requesting permission for the domain.  For Google Books, VitalSource, etc.
+
 When voice's language and detected language mismatch, should warn user?
 
 when select Matthew/Joanna/etc. ask user to enter aWS creds
