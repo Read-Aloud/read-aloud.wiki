@@ -1,3 +1,5 @@
+user reports "Loads forever if I switch books" on kindle
+
 For cross-domain iframes, try requesting permission for the domain.  For Google Books, VitalSource, etc.
 
 When voice's language and detected language mismatch, should warn user?
