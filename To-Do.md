@@ -1,3 +1,5 @@
+rotate api_keys for openfpt
+
 user reports "Loads forever if I switch books" on kindle
 
 For cross-domain iframes, try requesting permission for the domain.  For Google Books, VitalSource, etc.
