@@ -1,3 +1,6 @@
+what todo FF premium voices?
+currently redirects all local URLs to PDF upload
+
 rotate api_keys for openfpt
 
 user reports "Loads forever if I switch books" on kindle
