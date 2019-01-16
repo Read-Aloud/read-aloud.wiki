@@ -2,7 +2,7 @@ remove long strings of asterisks, dashes, etc.
 
 IBM fails at "<TN:" https://novelplanet.com/Novel/Tsuki-ga-Michibiku-Isekai-Douchuu/c25?id=76733
 
-what to do FF premium voices?
+implement payment for FF premium voices
 
 auto-rotate api_keys for openfpt
 
@@ -31,8 +31,6 @@ problem pausing with Google Female TTS voice extension
 rewind not working for native Microsoft voices
 
 should always insert spaces between PDF text spans?
-
-race condition if stop/pause occur before oncanplay event
 
 capture page markup in issue report
 
