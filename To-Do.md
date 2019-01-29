@@ -1,3 +1,5 @@
+put back volume slider?
+
 remove long strings of asterisks, dashes, etc.
 
 IBM fails at "<TN:" https://novelplanet.com/Novel/Tsuki-ga-Michibiku-Isekai-Douchuu/c25?id=76733
