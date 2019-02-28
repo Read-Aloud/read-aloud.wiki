@@ -1,3 +1,5 @@
+disable pause for ChromeOS voices
+
 put back volume slider?
 
 remove long strings of asterisks, dashes, etc.
