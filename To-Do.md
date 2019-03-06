@@ -4,8 +4,6 @@ IBM fails at "<TN:" https://novelplanet.com/Novel/Tsuki-ga-Michibiku-Isekai-Douc
 
 implement payment for FF premium voices
 
-auto-rotate api_keys for openfpt
-
 user reports "Loads forever if I switch books" on kindle
 
 For cross-domain iframes, try requesting permission for the domain.  For Google Books, VitalSource, etc.
@@ -31,8 +29,6 @@ should always insert spaces between PDF text spans?
 capture page markup in issue report
 
 understand and utilize ARIA markup
-
-use a lower para threshold for East Asian languages
 
 make read.amazon.com work better
 - not reading lists (The China Study chapter 3)
