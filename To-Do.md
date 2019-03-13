@@ -6,8 +6,6 @@ implement payment for FF premium voices
 
 user reports "Loads forever if I switch books" on kindle
 
-For cross-domain iframes, try requesting permission for the domain.  For Google Books, VitalSource, etc.
-
 When voice's language and detected language mismatch, should warn user?
 
 local MS voice handling of `<text are here>`
@@ -33,5 +31,6 @@ understand and utilize ARIA markup
 make read.amazon.com work better
 - not reading lists (The China Study chapter 3)
 - skipping first paragraph (page 52)
+- don't read citations
 
 show red icon while reading
