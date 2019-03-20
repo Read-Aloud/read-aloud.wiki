@@ -6,8 +6,6 @@ IBM fails at "<TN:" https://novelplanet.com/Novel/Tsuki-ga-Michibiku-Isekai-Douc
 
 implement payment for FF premium voices
 
-user reports "Loads forever if I switch books" on kindle
-
 When voice's language and detected language mismatch, should warn user?
 
 local MS voice handling of `<text are here>`
@@ -29,10 +27,3 @@ should always insert spaces between PDF text spans?
 capture page markup in issue report
 
 understand and utilize ARIA markup
-
-make read.amazon.com work better
-- not reading lists (The China Study chapter 3)
-- skipping first paragraph (page 52)
-- don't read citations
-
-show red icon while reading
