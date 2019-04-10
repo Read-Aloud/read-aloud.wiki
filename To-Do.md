@@ -1,3 +1,5 @@
+restrict to max 1h of continuous playback, pause
+
 use dom-distiller?
 
 test if pause works on FF Android
