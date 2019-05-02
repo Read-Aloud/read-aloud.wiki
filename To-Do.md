@@ -1,3 +1,5 @@
+improve product description for SEO
+
 restrict to max 1h of continuous playback, pause
 
 use dom-distiller?
