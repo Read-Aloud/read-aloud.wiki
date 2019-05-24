@@ -1,4 +1,4 @@
-improve product description for SEO
+user friendly desc for token_missing error
 
 restrict to max 1h of continuous playback, pause
 
