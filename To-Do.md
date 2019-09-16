@@ -20,13 +20,9 @@ reported: FF Android ff/rw not working
 
 Out of Memory on Android https://www.cbc.ca/news/politics/trudeau-tariffs-canada-day-1.4730323
 
-test local Microsoft voice on FF
-
 need to test local voices on MacOS
 
 explain common issues in report issues page
-
-rewind not working for native Microsoft voices
 
 should always insert spaces between PDF text spans?
 
