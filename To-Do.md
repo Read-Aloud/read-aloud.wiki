@@ -1,3 +1,5 @@
+Sometimes I'd like to read one paragraph at a time, and I can't do it very easily by pausing and playing
+
 user friendly desc for token_missing error
 
 restrict to max 1h of continuous playback, pause
