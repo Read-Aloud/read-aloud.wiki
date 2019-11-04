@@ -1,12 +1,20 @@
-update pdf.js PDF viewer
+firefox missing aws-sdk
 
-Sometimes I'd like to read one paragraph at a time, and I can't do it very easily by pausing and playing
+show warning in main popup if speed too high for voice
 
-user friendly desc for token_missing error
+login.iready is the most issue reported
+
+should fix silenceremove ::::10: for svc-google, svc-tts-windows
+
+update pdf.js viewer to latest version
+
+"Sometimes I'd like to read one paragraph at a time, and I can't do it very easily by pausing and playing"
+
+user friendly desc for token_missing error (please sign into Chrome)
 
 restrict to max 1h of continuous playback, pause
 
-test if pause works on FF Android
+check pause Android voice, test if pause works on FF Android
 
 remove long strings of asterisks, dashes, etc.
 
